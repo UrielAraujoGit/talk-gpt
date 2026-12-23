@@ -7,21 +7,27 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "talk": "node scripts/talk.mjs",
+    "tts": "node scripts/kokoro-server.mjs"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0",
+    "@fontsource-variable/inter": "^5.3.2",
+    "@google/genai": "^3.10.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@huggingface/transformers": "^3.8.1",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/devtools": "^0.9.2",
-    "@vitejs/devtools-rolldown": "^0.9.2",
-    "@vitejs/devtools-vite": "^0.9.2",
     "@vitejs/plugin-react": "^6.3.1",
+    "kokoro-js": "^1.2.1",
     "oxlint": "^1.97.0",
+    "tailwindcss": "^4.3.5",
     "typescript": "~7.0.2",
     "vite": "^8.4.3"
   }
